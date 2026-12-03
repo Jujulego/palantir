@@ -2723,9 +2723,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/speed-insights@npm:2.1.0":
-  version: 2.1.0
-  resolution: "@vercel/speed-insights@npm:2.1.0"
+"@vercel/speed-insights@npm:2.1.1":
+  version: 2.1.1
+  resolution: "@vercel/speed-insights@npm:2.1.1"
   peerDependencies:
     "@sveltejs/kit": ^1 || ^2 || ^3 || ^3.0.0-next.0
     next: ">= 13"
@@ -2733,7 +2733,7 @@ __metadata:
     react: ^18 || ^19 || ^19.0.0-rc
     svelte: ">= 4"
     vue: ^3
-    vue-router: ^4
+    vue-router: ^4 || ^5
   peerDependenciesMeta:
     "@sveltejs/kit":
       optional: true
@@ -2749,7 +2749,7 @@ __metadata:
       optional: true
     vue-router:
       optional: true
-  checksum: 10c0/3f7539bd7d6253f6aacb2ab814c2801d09c94ea4edb63d0571f0b95367c2749cbb2f77b438a02cc6e015509eaae4aa6a66d74015ef1faed41a6146a6df0268e9
+  checksum: 10c0/32604eeae6760ec29e08c1a809f301532df4a07e093d939cf2f27c3455590a0b1ca74b9d44623f290986a6e0a034a5e9d568f8449ad782057e775620ff564c59
   languageName: node
   linkType: hard
 
@@ -6120,7 +6120,7 @@ __metadata:
     "@types/react-dom": "npm:19.3.0"
     "@types/react-syntax-highlighter": "npm:15.5.13"
     "@vercel/analytics": "npm:2.0.1"
-    "@vercel/speed-insights": "npm:2.1.0"
+    "@vercel/speed-insights": "npm:2.1.1"
     "@vitejs/plugin-react": "npm:6.3.0"
     "@vitest/coverage-v8": "npm:5.1.2"
     babel-plugin-react-compiler: "npm:1.0.0"
