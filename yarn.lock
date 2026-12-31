@@ -5592,10 +5592,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mapbox-gl@npm:3.35.2":
-  version: 3.35.2
-  resolution: "mapbox-gl@npm:3.35.2"
-  checksum: 10c0/acb329fa9cb737406ac76f53048d7dfc5fda6655fd43a6afc7475125e865b643c967b363104885dde2b746c944a993ce344c39e2383dfba29e9d15db248eac04
+"mapbox-gl@npm:3.37.1":
+  version: 3.37.1
+  resolution: "mapbox-gl@npm:3.37.1"
+  checksum: 10c0/581b0e4facc86aab95abe0691db8165c8efdc8e0f1d3918be8f924f42469dab44a12366b49a4eb5579cbba20756a52b18268140df9782947b2c3828eb4037483
   languageName: node
   linkType: hard
 
@@ -6149,7 +6149,7 @@ __metadata:
     ipaddr.js: "npm:2.5.0"
     jsdom: "npm:31.3.0"
     kyrielle: "npm:2.9.0"
-    mapbox-gl: "npm:3.35.2"
+    mapbox-gl: "npm:3.37.1"
     motion: "npm:14.14.0"
     next: "npm:16.4.6"
     next-connect: "npm:1.0.0"
