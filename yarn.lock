@@ -577,12 +577,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fragaria/address-formatter@npm:7.1.2":
-  version: 7.1.2
-  resolution: "@fragaria/address-formatter@npm:7.1.2"
+"@fragaria/address-formatter@npm:7.2.0":
+  version: 7.2.0
+  resolution: "@fragaria/address-formatter@npm:7.2.0"
   dependencies:
     mustache: "npm:^4.0.0"
-  checksum: 10c0/1c9f4cb838d51bd18c0b8b253ecdff6c15c7891c3ad3575b1ac9a3e5e1ae5e0ada4c7d5b4cbba2cf52b04882d3f86af93252001115509429942618e80696dfaf
+  checksum: 10c0/c5ec9ac080cd9507d4af2497588207171a39a789c49ada7b422163ea7c86182fb9609681b62619d25c049bd0f316ae9e374ee7f60105d405e052547ae3b292c2
   languageName: node
   linkType: hard
 
@@ -6120,7 +6120,7 @@ __metadata:
     "@emotion/cache": "npm:11.14.0"
     "@emotion/react": "npm:11.14.0"
     "@emotion/styled": "npm:11.14.1"
-    "@fragaria/address-formatter": "npm:7.1.2"
+    "@fragaria/address-formatter": "npm:7.2.0"
     "@microsoft/eslint-formatter-sarif": "npm:3.1.0"
     "@mui/icons-material": "npm:9.6.0"
     "@mui/material": "npm:9.6.0"
